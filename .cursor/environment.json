@@ -1,0 +1,9 @@
+{
+  "name": "Seyble",
+  "install": "[ ! -d '/agent/repos/sable' ] || cd '/agent/repos/sable' || exit $?\nbash .cursor/install.sh",
+  "start": "[ ! -d '/agent/repos/sable' ] || cd '/agent/repos/sable' || exit $?\nbash .cursor/start.sh",
+  "ports": [
+    { "name": "site", "port": 8080 },
+    { "name": "play", "port": 8081 }
+  ]
+}
